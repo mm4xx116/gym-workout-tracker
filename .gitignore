@@ -1,0 +1,13 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+*.iml
+*.db
+*.db-shm
+*.db-wal
+logs/
+screens/
+start-all.bat
+screenshots.bat
